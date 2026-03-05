@@ -1,4 +1,4 @@
-# AI for Software Developers — A Practical Guide
+learning AI
 
 > A ground-up, no-fluff guide to understanding and building with AI.  
 > Written by a developer, for developers. Every concept earns its place.
